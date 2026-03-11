@@ -1,0 +1,16 @@
+{
+  "name": "gps-microservice",
+  "version": "1.0.0",
+  "description": "GPS classroom microservice",
+  "main": "serverbcs0191.js",
+  "scripts": {
+    "start": "node serverbcs0191.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Muntasir V P",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
